@@ -1,0 +1,5 @@
+在目前的项目中，Domain层主要负责容纳了所有的UseCase，把用户对数据的操作进行了封装，是Presentation层和Data层之间的桥梁。但是由于项目在app端的业务逻辑大多十分简单，都是Presentation触发获取／修改数据的请求，调用Domain层对应的UseCase，UseCase再调用Data层对应的方法。大部分这个过程中Domain层不会对Presentation的请求参数进行处理而是直接传递给Data层（例如登陆请求中的username和password），对Data层返回的数据也不会进行处理而是直接返回给Presentation层。
+
+## 存在Domain层的优点
+
+## 存在Domain层的缺点
