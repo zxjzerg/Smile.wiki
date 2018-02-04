@@ -1,3 +1,3 @@
-* [主页](https://github.com/zxjzerg/Smile/wiki/HOME.md)
+* [主页](https://github.com/zxjzerg/Smile/wiki)
   * 项目设计
   * 开发心得
